@@ -1,7 +1,12 @@
-Hello, this repo will stand as a test template for future projects I will be working on
+# 📄 Repository Overview
 
-It will be organized with 2-3 branches, one being the main, the other being a developer, and I am still working on the third
+Hello! This repository serves as a test template for future projects I will be working on.
 
-Additionally, the main branch will hold the code, the data, and any other supplemental information 
+It will be organized into **2–3 branches**:
+- **main** – contains the final code and project structure  
+- **developer** – used for active development  
+- a third branch that is currently in progress
 
-Please feel free to contact me via GitHub if you have any questions 
+The **main branch** will hold the code, the data, and any other supplemental project information.
+
+If you have any questions, please feel free to contact me through GitHub.
